@@ -72,11 +72,11 @@ I am a curious learner who is always eager to explore new technologies, contribu
 
 ## 🤝 Let's Connect
 
-📧 **Email:** your-email@gmail.com
+📧 **Email:** ashwininh1818@gmail.com
 
-💼 **LinkedIn:** https://linkedin.com/in/your-profile
+💼 **LinkedIn:** https://www.linkedin.com/in/ashwini-n-hiresomannavar-856449390/
 
-💻 **GitHub:** https://github.com/ashwini1818
+💻 **GitHub:** https://github.com/Ashwinivk-create
 
 ---
 
