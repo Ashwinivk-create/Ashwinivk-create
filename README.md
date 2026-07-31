@@ -19,7 +19,6 @@ I am a curious learner who is always eager to explore new technologies, contribu
 
 ### 💻 Programming
 - Java
-- SQL
 
 ### ⚙️ Backend Development
 - Spring Boot
@@ -43,7 +42,6 @@ I am a curious learner who is always eager to explore new technologies, contribu
 - CI/CD
 
 ### 🧰 Tools
-- IntelliJ IDEA
 - Eclipse
 - VS Code
 - Postman
@@ -56,7 +54,7 @@ I am a curious learner who is always eager to explore new technologies, contribu
 - Spring Boot • REST APIs • MySQL • Docker • Kubernetes • AWS
 
 🔹 **Secure Chat Platform**
-- Node.js • Express.js • MongoDB • Socket.IO • Real-time Communication
+- Python (Django), HTML, CSS, JavaScript, SQLite, REST APIs
 
 ---
 
